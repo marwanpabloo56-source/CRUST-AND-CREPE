@@ -422,12 +422,28 @@ footer{margin-top:34px;padding:26px 0 30px;border-top:1px solid var(--line);back
           <button class="add" onclick="add('c10')">أضف للسلة +</button>
         </div>
       </article>
-    </div>
-    <div class="rows">
-      <div class="row"><div><div class="row-name">بطاطس سوري</div><div class="row-desc">بطاطس بالبهارات والثومية</div></div>
-        <div class="row-right"><div class="price">40 <small>ج.م</small></div><button class="mini-add" onclick="add('c11')">+</button></div></div>
-      <div class="row"><div><div class="row-name">كولا 1 لتر</div><div class="row-desc">مثلجة</div></div>
-        <div class="row-right"><div class="price">20 <small>ج.م</small></div><button class="mini-add" onclick="add('c12')">+</button></div></div>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="c11" alt="بطاطس سوري" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">بطاطس سوري</div><div class="price">40 <small>ج.م</small></div></div>
+          <p class="card-desc">بطاطس بالبهارات والثومية</p>
+          <button class="add" onclick="add('c11')">أضف للسلة +</button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="c12" alt="كولا 1 لتر" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">كولا 1 لتر</div><div class="price">20 <small>ج.م</small></div></div>
+          <p class="card-desc">مثلجة</p>
+          <button class="add" onclick="add('c12')">أضف للسلة +</button>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -483,7 +499,7 @@ footer{margin-top:34px;padding:26px 0 30px;border-top:1px solid var(--line);back
 
 <script>
 const WA="201210333578";
-const ITEMS={"c1": {"n": "بيتزا دبل تشيز", "p": 155, "i": "c1"}, "c2": {"n": "بيتزا بيبروني", "p": 165, "i": "c2"}, "c3": {"n": "بيتزا فراخ باربكيو", "p": 170, "i": "c3"}, "c4": {"n": "بيتزا مارجريتا", "p": 140, "i": "c4"}, "c5": {"n": "كريب فراخ بانيه", "p": 90, "i": "c5"}, "c6": {"n": "كريب ميكس جبن", "p": 85, "i": "c6"}, "c7": {"n": "كريب نوتيلا", "p": 75, "i": "c7"}, "c8": {"n": "نجرسكو فراخ", "p": 130, "i": "c8"}, "c9": {"n": "ساندوتش بطاطس سوري", "p": 45, "i": "c9"}, "c10": {"n": "عرض Double Trouble", "p": 250, "i": "c10"}, "c11": {"n": "بطاطس سوري", "p": 40, "i": ""}, "c12": {"n": "كولا 1 لتر", "p": 20, "i": ""}};
+const ITEMS={"c1": {"n": "بيتزا دبل تشيز", "p": 155, "i": "c1"}, "c2": {"n": "بيتزا بيبروني", "p": 165, "i": "c2"}, "c3": {"n": "بيتزا فراخ باربكيو", "p": 170, "i": "c3"}, "c4": {"n": "بيتزا مارجريتا", "p": 140, "i": "c4"}, "c5": {"n": "كريب فراخ بانيه", "p": 90, "i": "c5"}, "c6": {"n": "كريب ميكس جبن", "p": 85, "i": "c6"}, "c7": {"n": "كريب نوتيلا", "p": 75, "i": "c7"}, "c8": {"n": "نجرسكو فراخ", "p": 130, "i": "c8"}, "c9": {"n": "ساندوتش بطاطس سوري", "p": 45, "i": "c9"}, "c10": {"n": "عرض Double Trouble", "p": 250, "i": "c10"}, "c11": {"n": "بطاطس سوري", "p": 40, "i": "c11"}, "c12": {"n": "كولا 1 لتر", "p": 20, "i": "c12"}};
 const cart={};
 const fmt=n=>n.toLocaleString('en-US')+" ج.م";
 
